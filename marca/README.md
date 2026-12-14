@@ -1,6 +1,6 @@
 # Marca de Bastida Studio
 
-Una muralla almenada sobre una colina, con la puerta en terracota. *Juegos hechos pieza a pieza desde Mallorca.*
+Una muralla almenada sobre una colina, con la puerta en terracota. *Juegos hechos pieza a pieza.*
 
 ## Logos (`logos/`)
 
@@ -14,7 +14,7 @@ Una muralla almenada sobre una colina, con la puerta en terracota. *Juegos hecho
 | `bastida-icono-negativo.svg` | Icono sobre fondo oscuro, con el fondo incluido |
 
 Los SVG con texto llevan la tipografía incrustada, así que se ven igual en cualquier ordenador.
-El original con todas las láminas (variantes, colores, tipografía y uso) está en `original/Bastida Studio — logo.html`; se abre con el navegador.
+El original con todas las láminas (variantes, colores, tipografía y uso) no se sube a este repositorio público; se guarda aparte, fuera de GitHub.
 
 ## Colores
 

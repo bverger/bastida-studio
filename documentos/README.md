@@ -1,6 +1,6 @@
 # Documentación de Bastida Studio
 
-Estudio independiente de videojuegos de una sola persona, en Mallorca.
+Estudio independiente de videojuegos.
 
 ## Juegos
 
