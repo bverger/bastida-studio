@@ -33,7 +33,7 @@ MADE FOR PHONES
 Everything is done by dragging with one finger, in landscape. A guided first flight teaches you the basics in a minute.
 
 NO ADS, NO PURCHASES, NO ACCOUNT
-The game works offline and does not collect any data. Your progress is saved on your device.
+The game works offline. It collects no personal data; it only sends anonymous gameplay statistics when online, which you can switch off in the main menu. Your progress is saved on your device.
 
 Languages: English and Spanish.
 
@@ -62,7 +62,7 @@ PENSADO PARA EL MÓVIL
 Todo se hace arrastrando con un dedo, en horizontal. Un primer vuelo guiado te enseña lo básico en un minuto.
 
 SIN ANUNCIOS, SIN COMPRAS, SIN CUENTA
-El juego funciona sin conexión y no recoge ningún dato. La partida se guarda en tu dispositivo.
+El juego funciona sin conexión. No recoge datos personales; solo envía estadísticas de juego anónimas cuando hay conexión, y puedes desactivarlas en el menú principal. La partida se guarda en tu dispositivo.
 
 Idiomas: español e inglés.
 
@@ -73,7 +73,12 @@ Idiomas: español e inglés.
 - **Anuncios:** no contiene anuncios.
 - **Clasificación de contenido:** categoría Juego; sin violencia, sexo, lenguaje soez, drogas, apuestas ni interacción entre usuarios; no comparte ubicación ni permite compras. Resultado esperado: PEGI 3 / Everyone.
 - **Público objetivo:** 13 años o más (evita los requisitos extra de apps para niños).
-- **Seguridad de los datos:** la app no recoge ni comparte datos de usuario. No pide permisos y no se conecta a internet.
+- **Seguridad de los datos** (desde la 0.6, que envía estadísticas anónimas):
+  - ¿Recoge datos? **Sí**. ¿Comparte datos con terceros? **No** (Supabase actúa como encargado del tratamiento, no cuenta como "compartir").
+  - Tipos: **Actividad en la app → Interacciones en la app** (eventos de juego) y **Información y rendimiento de la app → Otros datos de rendimiento**, si se pide (versión, plataforma, tamaño de pantalla). **Identificadores del dispositivo u otros:** el identificador aleatorio de instalación.
+  - Finalidad: **Analítica**. Tratamiento: datos **cifrados en tránsito** (HTTPS). Recogida **opcional**: el jugador puede desactivarla en el menú.
+  - Eliminación: los datos no se pueden vincular a una persona; las solicitudes se atienden por correo (hola.bastidastudio@gmail.com).
+  - Permisos: solo **INTERNET** (necesario para enviar las estadísticas).
 - **App de noticias / salud / finanzas / gobierno:** no.
 - **Política de privacidad:** https://bverger.github.io/bastida-studio/aerodromo/privacidad.html
 - **Correo de contacto (ficha de la tienda):** hola.bastidastudio@gmail.com
