@@ -17,14 +17,14 @@ La documentación de diseño de cada juego vive en su propio repositorio; aquí 
 | Canal | Estado |
 |---|---|
 | Web | GitHub Pages, desde la carpeta `web/` de este repositorio |
+| Correo de contacto | hola.bastidastudio@gmail.com (público: web, tiendas y política de privacidad) |
 | itch.io | Perfil `bastida`. Aeródromo público, con donaciones ("$0 or donate") y datos fiscales W-8BEN como particular |
 | Google Play | Cuenta de desarrollador personal "bastida studio", pendiente de verificar identidad. Declarada como no comerciante |
 | Steam | Pendiente; ver la lista de Aquae (`STEAM.md` en su repositorio) |
 
 ## Pendiente
 
-- Correo de contacto público: añadirlo en `herramientas/generar_web.py` (variable `CORREO`) y regenerar la web.
-- Dominio propio (opcional), p. ej. para un correo `hola@…`.
+- Dominio propio (opcional): `bastidastudio.com` estaba libre el 14-12-2026. Permitiría `hola@bastidastudio.com`; el correo se cambia en `herramientas/generar_web.py` (variable `CORREO`).
 - Google Play: terminar las verificaciones, crear la app y hacer la prueba cerrada (12 testers, 14 días).
 
 ## Aeródromo (`aerodromo/`)

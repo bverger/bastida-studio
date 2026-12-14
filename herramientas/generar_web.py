@@ -6,7 +6,7 @@ Escribe las páginas en la carpeta web/, que es lo único que publica GitHub Pag
 """
 from pathlib import Path
 
-CORREO = ""  # p. ej. "hola@bastidastudio.com"; vacío = se muestra como pendiente
+CORREO = "hola.bastidastudio@gmail.com"  # vacío = se muestra como pendiente
 ITCH = "https://bastida.itch.io/aerodromo"
 ANIO = 2026
 FECHA_PRIVACIDAD = {"es": "14 de diciembre de 2026", "en": "14 December 2026"}

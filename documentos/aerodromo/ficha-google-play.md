@@ -75,7 +75,9 @@ Idiomas: español e inglés.
 - **Público objetivo:** 13 años o más (evita los requisitos extra de apps para niños).
 - **Seguridad de los datos:** la app no recoge ni comparte datos de usuario. No pide permisos y no se conecta a internet.
 - **App de noticias / salud / finanzas / gobierno:** no.
-- **Política de privacidad:** hace falta una URL pública; el texto está en `politica-privacidad.md`.
+- **Política de privacidad:** https://bverger.github.io/bastida-studio/aerodromo/privacidad.html
+- **Correo de contacto (ficha de la tienda):** hola.bastidastudio@gmail.com
+- **Sitio web:** https://bverger.github.io/bastida-studio/
 - **Contenido generado con IA:** Play no tiene un apartado equivalente al de itch.io para juegos sin IA generativa dentro de la app; no hay nada que declarar en el formulario.
 
 ## Notas de la versión (0.5)
