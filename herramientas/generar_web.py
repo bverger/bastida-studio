@@ -1,8 +1,8 @@
 """Genera las páginas de la web de Bastida Studio.
 
-Uso:  python web-bastida/_src/generar.py
+Uso:  python herramientas/generar_web.py
 Cambia CORREO cuando tengas el correo de contacto público y vuelve a ejecutarlo.
-GitHub Pages ignora las carpetas que empiezan por "_", así que este script no se publica.
+Escribe las páginas en la carpeta web/, que es lo único que publica GitHub Pages.
 """
 from pathlib import Path
 
@@ -11,7 +11,7 @@ ITCH = "https://bastida.itch.io/aerodromo"
 ANIO = 2026
 FECHA_PRIVACIDAD = {"es": "14 de diciembre de 2026", "en": "14 December 2026"}
 
-RAIZ = Path(__file__).resolve().parent.parent
+RAIZ = Path(__file__).resolve().parent.parent / "web"
 
 LOGO_SVG = (
     '<svg viewBox="0 0 260 170" role="img" aria-label="Bastida Studio">'
