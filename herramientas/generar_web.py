@@ -9,7 +9,7 @@ from pathlib import Path
 CORREO = "hola.bastidastudio@gmail.com"  # vacío = se muestra como pendiente
 ITCH = "https://bastida.itch.io/aerodromo"
 ANIO = 2026
-FECHA_PRIVACIDAD = {"es": "14 de diciembre de 2026", "en": "14 December 2026"}
+FECHA_PRIVACIDAD = {"es": "15 de diciembre de 2026", "en": "15 December 2026"}
 
 RAIZ = Path(__file__).resolve().parent.parent / "web"
 
@@ -278,6 +278,9 @@ def privacidad():
     <li>They are used only to improve the game. They are not sold, not shared with anyone else and not used for advertising. They are kept for at most two years.</li>
     <li><strong>You can switch them off at any time</strong> in the main menu (“Anonymous stats: ON/OFF”). When switched off, nothing more is sent.</li>
   </ul>
+  <h2 id="delete">Deleting your data</h2>
+  <p>You can ask us to delete the statistics sent from your game at any time, without giving any reason. Because they are anonymous, we need a few details to find them: write to {contacto_en} with the subject “Delete my data”, and tell us the platform (Android or web), the game language and the approximate dates and times you played. We will delete the events that match within 30 days and confirm it by email. If we cannot tell them apart from other players’ events with certainty, we will let you know.</p>
+  <p>To stop sending statistics, switch them off in the main menu. Uninstalling the game also deletes its random identifier, so a new installation is not linked to the old one.</p>
   <h2>Web version</h2>
   <p>The web version is hosted on itch.io. When you visit that page, itch.io may process data under <a href="https://itch.io/docs/legal/privacy-policy">its own privacy policy</a>.</p>
   <h2>Children</h2>
@@ -307,6 +310,9 @@ def privacidad():
     <li>Se usan solo para mejorar el juego. No se venden, no se comparten con nadie y no se usan para publicidad. Se conservan como máximo dos años.</li>
     <li><strong>Puedes desactivarlas cuando quieras</strong> en el menú principal («Estadísticas anónimas: SÍ/NO»). Desactivadas, no se envía nada más.</li>
   </ul>
+  <h2 id="borrar">Borrar tus datos</h2>
+  <p>Puedes pedirnos que borremos las estadísticas enviadas desde tu juego cuando quieras, sin dar ningún motivo. Como son anónimas, necesitamos algunos datos para encontrarlas: escribe a {contacto_es} con el asunto «Borrar mis datos» e indica la plataforma (Android o web), el idioma del juego y las fechas y horas aproximadas en que jugaste. Borraremos los eventos que coincidan en un plazo de 30 días y te lo confirmaremos por correo. Si no pudiéramos distinguirlos con seguridad de los de otros jugadores, te lo diremos.</p>
+  <p>Para dejar de enviar estadísticas, desactívalas en el menú principal. Al desinstalar el juego también se borra su identificador aleatorio, así que una instalación nueva no queda vinculada a la anterior.</p>
   <h2>Versión web</h2>
   <p>La versión web está alojada en itch.io. Al visitar esa página, itch.io puede tratar datos según <a href="https://itch.io/docs/legal/privacy-policy">su propia política de privacidad</a>.</p>
   <h2>Menores</h2>
